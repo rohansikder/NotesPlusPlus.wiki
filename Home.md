@@ -1,5 +1,8 @@
-Welcome to the Notes++ wiki!
+# Welcome to the Notes++ wiki!
 
 Welcome to my app called Notes++ this app includes adding and delete notes, It also includes weather integration which is linked with your GPS.
 
+
 ![image](https://user-images.githubusercontent.com/80963667/163034453-9bf08dc1-9281-41d7-ab33-1cc4270c99b8.png)
+
+Here is the Page which the app opens on, here it shows you a you a brief Weather Forecast of the day. Double Tapping the Weather Card updates the location and weather if needed.
