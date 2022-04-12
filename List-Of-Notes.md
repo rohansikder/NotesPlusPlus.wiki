@@ -1,4 +1,4 @@
-List Of Notes
+# Where to see all of your notes and how to delete them.
 
 ![image](https://user-images.githubusercontent.com/80963667/163050563-a7f98415-6610-4778-bf13-d6f1777e5f44.png)
 ![image](https://user-images.githubusercontent.com/80963667/163050621-00833955-e175-4674-b3a7-e51a2d11b1df.png)
