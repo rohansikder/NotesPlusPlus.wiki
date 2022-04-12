@@ -5,4 +5,4 @@ Welcome to my app called Notes++ this app includes adding and delete notes, It a
 
 ![image](https://user-images.githubusercontent.com/80963667/163034453-9bf08dc1-9281-41d7-ab33-1cc4270c99b8.png)
 
-Here is the Page which the app opens on, here it shows you a you a brief Weather Forecast of the day. Double Tapping the Weather Card updates the location and weather if needed.
+Here is the Page which the app opens on, here it shows you a you a brief Weather Forecast of the day. Double Tapping the Weather Card updates the location and weather if needed. Recent notes are also shown at the bottom of the page.
