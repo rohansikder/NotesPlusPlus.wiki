@@ -12,5 +12,7 @@ In the Second picture if you click the Hamburger menu on top left this opens the
 ![image](https://user-images.githubusercontent.com/80963667/163041826-838e9f57-da74-469c-ad1d-93934eac6fa3.png)
 ![image](https://user-images.githubusercontent.com/80963667/163038975-5bf306c3-8d3e-45c7-84df-df6ed6fa3910.png)
 
+If you click the settings cog icon on the top right, this gives you the option to reset the app, and gives you a confirmation screen - This deletes all of your data from the app.
+
 
 
