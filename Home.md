@@ -1,6 +1,6 @@
 # Welcome to the Notes++ wiki!
 
-Welcome to my app called Notes++ this app includes adding and deleting notes (Reminders, Phones (Work In Progress)), It also includes weather integration which is linked with your GPS.
+Welcome to my app called Notes++ this app includes adding and deleting notes (Reminders, Phones (Work In Progress)) which is all saved and retrieved from your phone storage , It also includes weather integration which is linked with your GPS.
 
 ![image](https://user-images.githubusercontent.com/80963667/163034453-9bf08dc1-9281-41d7-ab33-1cc4270c99b8.png)
 ![image](https://user-images.githubusercontent.com/80963667/163045197-fb298e69-721d-428a-b12f-e89bc32a7b2a.png)
