@@ -7,7 +7,7 @@ Welcome to my app called Notes++ this app includes adding and deleting notes (Re
 
 Here is the Page which the app opens on, here it shows you a you a brief Weather Forecast of the day. Double Tapping the Weather Card updates the location and weather if needed. Recent notes are also shown at the bottom of the page.
 
-In the Second picture if you click the Hamburger menu on top left this opens the menu pop up where two options can either bring you to [List Of Notes](https://github.com/rohansikder/G00389052/wiki/List-Of-Notes) or List Of Reminders (Work-In-Progress) with how many Notes/reminders you have. In the bottom Left there is + Icon which opens all the add functionality where you can add Your [Note](https://github.com/rohansikder/G00389052/wiki/Add-Note), (Reminder, or take a picture - Work In Progress)
+In the Second picture if you click the Hamburger menu on top left this opens the menu pop up where two options can either bring you to [List Of Notes](https://github.com/rohansikder/G00389052/wiki/List-Of-Notes) or List Of Reminders (Work-In-Progress) with how many Notes/reminders you have. In the bottom Left there is + Icon which opens all the add functionality where you can [Add your Note](https://github.com/rohansikder/G00389052/wiki/Add-Note), (Reminder, or take a picture - Work In Progress)
 
 ![image](https://user-images.githubusercontent.com/80963667/163041826-838e9f57-da74-469c-ad1d-93934eac6fa3.png)
 ![image](https://user-images.githubusercontent.com/80963667/163038975-5bf306c3-8d3e-45c7-84df-df6ed6fa3910.png)
