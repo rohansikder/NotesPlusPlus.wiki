@@ -1,6 +1,6 @@
 # How to add notes to the app.
 
-After you enter the Add Note page, You will be greeted with with two input boxes Which is a Title and the Content of your note, Clicking Save note will add your note to the app.
+After you enter the Add Note page, You will be greeted with two input boxes Which is a Title and the Content of your note, Clicking Save note will add your note to the app.
 
 -Blank Inputs are invalid and users will receive feedback. 
 
