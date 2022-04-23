@@ -3,7 +3,7 @@
 Welcome to my app called Notes++ this app includes adding and deleting notes Reminders, (Photos (Work In Progress)) which is all saved and retrieved from your phone storage , It also includes weather integration which is linked with your GPS.
 
 ![image](https://user-images.githubusercontent.com/80963667/164915221-c61ab081-07c1-46de-978c-796270a617e3.png)
-![image](https://user-images.githubusercontent.com/80963667/164915267-c3911594-9f29-49aa-89b8-bef1a3efdaa4.png)
+![image](https://user-images.githubusercontent.com/80963667/164915423-96c4319f-1f69-4915-8e72-2f65ef9c3421.png)
 
 Here is the Page which the app opens on, here it shows you a you a brief Weather Forecast of the day and the Current Date. Double Tapping the Weather Card updates the location and weather if needed. Recent notes and reminders are also shown at the bottom of the page.
 
